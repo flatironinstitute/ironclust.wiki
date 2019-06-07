@@ -1,2 +1,3 @@
 [[Home]]  
-[[GUI:Trials]]  
+[[GUI:Trials]]
+[[Paired recording GUI]]
