@@ -1,2 +1,3 @@
-[[Home]]  
+[[Home]] 
+[[Tutorial]] 
 [[Paired recording GUI]]
