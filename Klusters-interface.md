@@ -23,3 +23,4 @@ Output
 - Run `irc export-klusters myparams.prm`
   - It will create `clu, res, fet, spk, par` files for each shank
   - All output files are stored in the `klusters` directory under the main direcotry containing `myparams.prm`
+
