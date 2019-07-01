@@ -1,5 +1,5 @@
 [[Home]]  
 [[Tutorial]]  
-[[Klusters exporter]]  
+[[Klusters interface]]  
 [[Paired recording GUI]]  
 
