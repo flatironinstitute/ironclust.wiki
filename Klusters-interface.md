@@ -16,6 +16,8 @@ Output
 
 # Running irc
 - To run an automated sorting, run `irc spikesort myparams.prm`.
+  - For longer recordings with minimal probe drift, you may wish to increase the batch length parameter.
+  - Default batch length: `batch_sec_drift = 300` (in seconds).
 
 # Exporting to Klusters format
 - Run `irc export-klusters myparams.prm`
