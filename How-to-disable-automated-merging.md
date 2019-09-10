@@ -1,0 +1,1 @@
+Set `maxWavCor = []` to disable automated merging.
