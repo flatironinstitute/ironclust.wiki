@@ -1,5 +1,6 @@
 [[Home]]  
 [[Tutorial]]  
 [[Klusters interface]]  
-[[Paired recording GUI]]  
+[[Phy interface]]  
+[[How to disable automated merging]]  
 
